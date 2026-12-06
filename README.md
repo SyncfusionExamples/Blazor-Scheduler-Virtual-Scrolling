@@ -4,46 +4,45 @@ This quick start project demonstrates how to implement virtual scrolling in the 
 
 ## Features
 
-- **Virtual Scrolling Support**: Efficiently handles large datasets without performance degradation
-- **Smooth Performance**: Render only visible appointments for optimal memory usage
-- **Blazor Integration**: Built with Syncfusion Blazor components
-- **Responsive Design**: Works seamlessly across different screen sizes
+- **Virtual scrolling support** - Demonstrates how to efficiently load and render large volumes of appointment data in the Scheduler.
+- **Optimized performance** - Reduces rendering overhead by loading only the visible appointments within the current viewport.
+- **Seamless navigation experience** - Allows users to scroll through extensive schedules without noticeable performance degradation.
+- **Efficient resource utilization** - Minimizes memory consumption and improves responsiveness when working with large datasets.
+- **Large dataset handling** - Supports displaying thousands of appointments while maintaining smooth scrolling and interaction.
+- **Dynamic data loading** - Loads scheduler data on demand as users navigate through timeline views.
+- **Enhanced user experience** - Provides a fluid scheduling experience with faster rendering and reduced wait times.
+- **Timeline view integration** - Demonstrates virtual scrolling capabilities in Scheduler timeline-based views for better scalability.
+- **Syncfusion Scheduler integration** - Showcases virtual scrolling features available in the Syncfusion Blazor Scheduler component.
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
 **Visual Studio 2026**:
 
 * Checkout this project to a location in your disk.
-* Open the project (`Scheduler_Virtual_Wasm.csproj` or `Schedulers_Virtual_Server.csproj`) file.
+* Open the project (Wasm -> `Scheduler_Virtual_Wasm.csproj` or Server -> `Schedulers_Virtual_Server.csproj`) file.
 * Restore the NuGet packages.
 * Run the project.
 
 **Visual Studio Code**:
 
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
-
-For server,
+* Ensure that you are in the repository root directory where the (Wasm -> `Scheduler_Virtual_Wasm.csproj` or Server -> `Schedulers_Virtual_Server.csproj`) file is located.
+* Restore the project dependencies:
 
 ```bash
-cd Blazor-Scheduler-Virtual-Scrolling
-cd Schedulers_Virtual_Server
 dotnet restore
-dotnet run
 ```
 
-For WASM,
+* Run the application:
 
 ```bash
-cd Blazor-Scheduler-Virtual-Scrolling
-cd Scheduler_Virtual_Wasm
-dotnet restore
 dotnet run
 ```
 
@@ -60,7 +59,7 @@ This application demonstrates virtual scrolling implementation in the Blazor Sch
 - **Virtual Scrolling Guide**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/virtual-scrolling
 - **License Registration**: https://blazor.syncfusion.com/documentation/getting-started/license-key/how-to-register-in-an-application
 
-## Online Examples
+## Online example
 
 - [Virtual Scrolling Demo](https://blazor.syncfusion.com/demos/scheduler/virtual-scrolling?theme=fluent2)
 
